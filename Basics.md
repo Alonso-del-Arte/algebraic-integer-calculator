@@ -479,6 +479,10 @@ symbol $\left(\frac{d}{p}\right)$ being 0, 1 or $-1$. Then $\langle p \rangle$
 * factorizes as $\langle p, \sqrt d \rangle$ if the Legendre symbol is 0
 * factorizes as $\langle p, x \pm \sqrt d \rangle$ if the Legendre symbol is 1
 
+Of course if $d = \pm p$ then the factorization of $\langle p \rangle$ is then 
+$\langle \sqrt d \rangle^2$. For the factorization of the numbers we might have 
+to adjust with multiplication by $-1$.
+
 (FINISH WRITING: FACTORIZATION OF ODD PRIME p)
 
 (FINISH WRITING)
