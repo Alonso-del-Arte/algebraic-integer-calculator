@@ -421,7 +421,9 @@ prime norms. For example, the numbers $6 \pm \sqrt{-5}$ both have norm 41.
 Whatever number in this domain has a norm divisible by 41, we can verify that it 
 is divisible by either $6 - \sqrt{-5}$ or its conjugate.
 
-(FINISH WRITING)
+But there are also prime numbers with norms that are squares of primes. For 
+example, 13 is prime in $\mathbb Z[\sqrt{-5}]$, and its norm is of course $169 = 
+13^2$.
 
 (FINISH WRITING)
 
