@@ -57,7 +57,8 @@ public class ProvisionalPureCubicInteger extends CubicInteger {
     // TODO: Write tests for this
     @Override
     public long norm() {
-        return 0;
+        long a = this.partA.getNumerator();
+        return a * a * a;
     }
     
     // TODO: Write tests for this
