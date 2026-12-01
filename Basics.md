@@ -447,7 +447,7 @@ products of secondary ideals. We see that $\langle 2 \rangle = \langle 2, 1 +
 The factorization of $\langle 2 \rangle$ requires a little more explanation than 
 is normally given. The prime ideal $\langle 2, 1 + \sqrt{-5} \rangle$ consists 
 of all numbers in this ring of the form $2x + (1 + \sqrt{-5})y$. If we set $x = 
--\sqrt{-5}$ and $y = 1$, then we have $2 \sqrt{-5} + 1 + \sqrt{-5} = 1 - 
+-\sqrt{-5}$ and $y = 1$, then we have $-2 \sqrt{-5} + 1 + \sqrt{-5} = 1 - 
 \sqrt{-5}$. Therefore $\langle 2, 1 - \sqrt{-5} \rangle = \langle 2, 1 + 
 \sqrt{-5} \rangle$.
 
