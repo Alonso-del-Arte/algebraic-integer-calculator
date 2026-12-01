@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2025 Alonso del Arte
+ * Copyright (C) 2026 Alonso del Arte
  *
  * This program is free software: you can redistribute it and/or modify it under 
  * the terms of the GNU General Public License as published by the Free Software 
@@ -42,6 +42,13 @@ public class ProvisionalPureCubicIntegerTest {
     private static final char CUBIC_ROOT_SYMBOL = '\u221B';
     
     private static final char EXPONENT_TWO_SYMBOL = '\u00B2';
+    
+    private static final Fraction ZERO = new Fraction(0);
+    
+    private static final int CUBIC_ROOT_BOUND 
+            = (int) Math.floor(Math.cbrt(Integer.MAX_VALUE));
+    
+    private static final int HALF_CUBIC_ROOT_BOUND = CUBIC_ROOT_BOUND >> 1;
     
     private static PureCubicRing chooseRing() {
         int n = randomNumber(6) + 2;
@@ -235,7 +242,36 @@ public class ProvisionalPureCubicIntegerTest {
         // TODO review the generated test code and remove the default call to fail.
         fail("The test case is a prototype.");
     }
+    
+    @Test
+    public void testNormPurelyRational() {
+        int a = randomNumber(CUBIC_ROOT_BOUND) - HALF_CUBIC_ROOT_BOUND;
+        CubicRing ring = chooseRing();
+        CubicInteger instance = new ProvisionalPureCubicInteger(a, 0, 0, ring);
+        int expected = a * a * a;
+        long actual = instance.norm();
+        String message = "Reckoning norm of " + instance.toString();
+        assertEquals(message, expected, actual);
+    }
+    
+    @Test
+    public void testNormPurelyRationalThroughFractions() {
+        int n = randomNumber(CUBIC_ROOT_BOUND) - HALF_CUBIC_ROOT_BOUND;
+        Fraction a = wrapInteger(n);
+        CubicRing ring = chooseRing();
+        CubicInteger instance = new ProvisionalPureCubicInteger(a, ZERO, ZERO, 
+                ring);
+        int expected = n * n * n;
+        long actual = instance.norm();
+        String message = "Reckoning norm of " + instance.toString();
+        assertEquals(message, expected, actual);
+    }
+    
+    // TODO: Test norm of a + b cbrt(d)
 
+    // TODO: Test norm of a + c cbrt(d)^2
+
+    // TODO: Test norm of a + b cbrt(d) + c cbrt(d)^2
     /**
      * Test of norm method, of class ProvisionalPureCubicInteger.
      */
