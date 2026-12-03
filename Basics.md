@@ -459,7 +459,7 @@ $\langle 2 \rangle$ in the ring of integers of $\mathbb Q(\sqrt d)$ is
 \equiv 1 \pmod 8$
 * $\langle 2, \sqrt d \rangle^2$ if $d \equiv 2 \pmod 4$
 * $\langle 2, 1 + \sqrt d \rangle^2$ if $d \equiv 3 \pmod 4$
-* Prime if $d \equiv 5 \pmod 8$
+* prime if $d \equiv 5 \pmod 8$
 
 Of course if the ring of integers of $\mathbb Q(\sqrt d)$ is a unique 
 factorization domain, any ideal that looks like a secondary ideal works out to a 
