@@ -483,7 +483,16 @@ Of course if $d = \pm p$ then the factorization of $\langle p \rangle$ is then
 $\langle \sqrt d \rangle^2$. For the factorization of the numbers we might have 
 to adjust with multiplication by $-1$.
 
-(FINISH WRITING: FACTORIZATION OF ODD PRIME p)
+For the next three examples, consider $\mathbb Z[\sqrt{10}]$. Since 
+$\left(\frac{10}{7}\right) = -1$, the number 7 is prime in this domain as is the 
+ideal $\langle 7 \rangle$. The number 5 can't be prime in this domain, but it 
+turns out to be irreducible, and there are multiple distinct factorizations of 
+multiples of 5. At least the ideal $\langle 5 \rangle$ has a unique 
+factorization as $\langle 5, \sqrt{10} \rangle^2$. The number 3 is not a divisor 
+of 10, but it also turns out to be irreducible but not prime in this domain. 
+From the factorization of $\langle 3 \rangle = \langle 3, 1 \pm sqrt{10} 
+\rangle$ we can readily derive multiple distinct factorizations of multiples of 
+3, such as that $9 = 3^2 = (-1)(1 \pm sqrt{10})$.
 
 (FINISH WRITING)
 
