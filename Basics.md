@@ -476,7 +476,7 @@ solutions in integers or not. These three scenarios correspond to the Legendre
 symbol $\left(\frac{d}{p}\right)$ being 0, 1 or $-1$. Then $\langle p \rangle$
 
 * is prime if the Legendre symbol is $-1$
-* factorizes as $\langle p, \sqrt d \rangle$ if the Legendre symbol is 0
+* factorizes as $\langle p, \sqrt d \rangle^2$ if the Legendre symbol is 0
 * factorizes as $\langle p, x \pm \sqrt d \rangle$ if the Legendre symbol is 1
 
 Of course if $d = \pm p$ then the factorization of $\langle p \rangle$ is then 
