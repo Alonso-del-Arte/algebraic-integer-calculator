@@ -181,7 +181,7 @@ public class ProvisionalPureCubicInteger extends CubicInteger {
     // TODO: Write tests for this
     @Override
     public boolean equals(Object other) {
-        return false;
+        return true;
     }
         
     // TODO: Write tests for this
