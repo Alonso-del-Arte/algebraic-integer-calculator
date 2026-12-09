@@ -219,6 +219,18 @@ public class ProvisionalPureCubicIntegerTest {
         assertEquals(message, instance, instance);
     }
     
+    @Test
+    public void testNotEqualsNull() {
+        int bound = 2048;
+        int a = randomNumber(bound) + 1;
+        int b = randomNumber(bound) + 2;
+        int c = randomNumber(bound) + 2;
+        PureCubicRing ring = chooseRing();
+        CubicInteger instance = new ProvisionalPureCubicInteger(a, b, c, ring);
+        String msg = instance.toString() + " should not equal null";
+        assert !instance.equals(null) : msg;
+    }
+    
     // TODO: Write tests for algebraic degrees 0, 1, 2
 
     /**
