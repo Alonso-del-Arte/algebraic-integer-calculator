@@ -16,6 +16,7 @@
  */
 package algebraics.cubics;
 
+import static algebraics.MockRingTest.provideNull;
 import static calculators.NumberTheoreticFunctionsCalculator.randomNumber;
 import static calculators.NumberTheoreticFunctionsCalculator.randomPowerOfTwo;
 import static calculators.NumberTheoreticFunctionsCalculator
@@ -210,25 +211,27 @@ public class ProvisionalPureCubicIntegerTest {
     @Test
     public void testReferentialEquality() {
         int bound = 2048;
-        int a = randomNumber(bound) + 1;
-        int b = randomNumber(bound) + 2;
-        int c = randomNumber(bound) + 2;
+        int halfBound = bound / 2;
+        int a = randomNumber(bound) - halfBound;
+        int b = randomNumber(bound) - halfBound;
+        int c = randomNumber(bound) - halfBound;
         PureCubicRing ring = chooseRing();
-        CubicInteger instance = new ProvisionalPureCubicInteger(a, b, c, ring);
-        String message = instance.toString() + " should equal itself";
-        assertEquals(message, instance, instance);
+        CubicInteger number = new ProvisionalPureCubicInteger(a, b, c, ring);
+        assertEquals(number, number);
     }
     
     @Test
     public void testNotEqualsNull() {
         int bound = 2048;
-        int a = randomNumber(bound) + 1;
-        int b = randomNumber(bound) + 2;
-        int c = randomNumber(bound) + 2;
+        int halfBound = bound / 2;
+        int a = randomNumber(bound) - halfBound;
+        int b = randomNumber(bound) - halfBound;
+        int c = randomNumber(bound) - halfBound;
         PureCubicRing ring = chooseRing();
         CubicInteger instance = new ProvisionalPureCubicInteger(a, b, c, ring);
+        Object obj = provideNull();
         String msg = instance.toString() + " should not equal null";
-        assert !instance.equals(null) : msg;
+        assert !instance.equals(obj) : msg;
     }
     
     // TODO: Write tests for algebraic degrees 0, 1, 2
